@@ -1,0 +1,226 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tennisrunde Ravelsbach//Spielplan//DE
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Tennis Doppel Erich 2026/27
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 1 (Montag)
+DTSTART:20260921T190000
+DTEND:20260921T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2026-09-21-spiel-1-Erich@local
+DESCRIPTION:Spiel 1 | Partner: Michael | Gegner: Franz + Kurt | Mit: Franz
+ \, Kurt\, Michael | Frei: Patrick
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 3 (Montag)
+DTSTART:20261005T190000
+DTEND:20261005T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2026-10-05-spiel-3-Erich@local
+DESCRIPTION:Spiel 3 | Partner: Patrick | Gegner: Franz + Kurt | Mit: Patri
+ ck\, Franz\, Kurt | Frei: Michael
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 4 (Montag)
+DTSTART:20261012T190000
+DTEND:20261012T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2026-10-12-spiel-4-Erich@local
+DESCRIPTION:Spiel 4 | Partner: Michael | Gegner: Patrick + Franz | Mit: Mi
+ chael\, Patrick\, Franz | Frei: Kurt
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 5 (Montag)
+DTSTART:20261019T190000
+DTEND:20261019T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2026-10-19-spiel-5-Erich@local
+DESCRIPTION:Spiel 5 | Partner: Patrick | Gegner: Kurt + Michael | Mit: Kur
+ t\, Michael\, Patrick | Frei: Franz
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 6 (Montag)
+DTSTART:20261026T190000
+DTEND:20261026T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2026-10-26-spiel-6-Erich@local
+DESCRIPTION:Spiel 6 | Partner: Michael | Gegner: Franz + Kurt | Mit: Franz
+ \, Kurt\, Michael | Frei: Patrick
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 8 (Montag)
+DTSTART:20261109T190000
+DTEND:20261109T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2026-11-09-spiel-8-Erich@local
+DESCRIPTION:Spiel 8 | Partner: Patrick | Gegner: Franz + Kurt | Mit: Patri
+ ck\, Franz\, Kurt | Frei: Michael
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 9 (Montag)
+DTSTART:20261116T190000
+DTEND:20261116T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2026-11-16-spiel-9-Erich@local
+DESCRIPTION:Spiel 9 | Partner: Michael | Gegner: Patrick + Franz | Mit: Mi
+ chael\, Patrick\, Franz | Frei: Kurt
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 10 (Montag)
+DTSTART:20261123T190000
+DTEND:20261123T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2026-11-23-spiel-10-Erich@local
+DESCRIPTION:Spiel 10 | Partner: Patrick | Gegner: Kurt + Michael | Mit: Ku
+ rt\, Michael\, Patrick | Frei: Franz
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 11 (Montag)
+DTSTART:20261130T190000
+DTEND:20261130T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2026-11-30-spiel-11-Erich@local
+DESCRIPTION:Spiel 11 | Partner: Michael | Gegner: Franz + Kurt | Mit: Fran
+ z\, Kurt\, Michael | Frei: Patrick
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 13 (Montag)
+DTSTART:20261214T190000
+DTEND:20261214T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2026-12-14-spiel-13-Erich@local
+DESCRIPTION:Spiel 13 | Partner: Patrick | Gegner: Franz + Kurt | Mit: Patr
+ ick\, Franz\, Kurt | Frei: Michael
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 14 (Montag)
+DTSTART:20261219T190000
+DTEND:20261219T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2026-12-19-spiel-14-Erich@local
+DESCRIPTION:Spiel 14 | Partner: Michael | Gegner: Patrick + Franz | Mit: M
+ ichael\, Patrick\, Franz | Frei: Kurt
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 15 (Montag)
+DTSTART:20270104T190000
+DTEND:20270104T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2027-01-04-spiel-15-Erich@local
+DESCRIPTION:Spiel 15 | Partner: Patrick | Gegner: Kurt + Michael | Mit: Ku
+ rt\, Michael\, Patrick | Frei: Franz
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 16 (Montag)
+DTSTART:20270111T190000
+DTEND:20270111T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2027-01-11-spiel-16-Erich@local
+DESCRIPTION:Spiel 16 | Partner: Michael | Gegner: Franz + Kurt | Mit: Fran
+ z\, Kurt\, Michael | Frei: Patrick
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 18 (Montag)
+DTSTART:20270125T190000
+DTEND:20270125T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2027-01-25-spiel-18-Erich@local
+DESCRIPTION:Spiel 18 | Partner: Patrick | Gegner: Franz + Kurt | Mit: Patr
+ ick\, Franz\, Kurt | Frei: Michael
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 19 (Montag)
+DTSTART:20270201T190000
+DTEND:20270201T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2027-02-01-spiel-19-Erich@local
+DESCRIPTION:Spiel 19 | Partner: Michael | Gegner: Patrick + Franz | Mit: M
+ ichael\, Patrick\, Franz | Frei: Kurt
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 20 (Montag)
+DTSTART:20270208T190000
+DTEND:20270208T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2027-02-08-spiel-20-Erich@local
+DESCRIPTION:Spiel 20 | Partner: Patrick | Gegner: Kurt + Michael | Mit: Ku
+ rt\, Michael\, Patrick | Frei: Franz
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 21 (Montag)
+DTSTART:20270215T190000
+DTEND:20270215T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2027-02-15-spiel-21-Erich@local
+DESCRIPTION:Spiel 21 | Partner: Michael | Gegner: Franz + Kurt | Mit: Fran
+ z\, Kurt\, Michael | Frei: Patrick
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 23 (Montag)
+DTSTART:20270301T190000
+DTEND:20270301T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2027-03-01-spiel-23-Erich@local
+DESCRIPTION:Spiel 23 | Partner: Patrick | Gegner: Franz + Kurt | Mit: Patr
+ ick\, Franz\, Kurt | Frei: Michael
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 24 (Montag)
+DTSTART:20270308T190000
+DTEND:20270308T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2027-03-08-spiel-24-Erich@local
+DESCRIPTION:Spiel 24 | Partner: Michael | Gegner: Patrick + Franz | Mit: M
+ ichael\, Patrick\, Franz | Frei: Kurt
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 25 (Montag)
+DTSTART:20270315T190000
+DTEND:20270315T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2027-03-15-spiel-25-Erich@local
+DESCRIPTION:Spiel 25 | Partner: Patrick | Gegner: Kurt + Michael | Mit: Ku
+ rt\, Michael\, Patrick | Frei: Franz
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 26 (Montag)
+DTSTART:20270322T190000
+DTEND:20270322T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2027-03-22-spiel-26-Erich@local
+DESCRIPTION:Spiel 26 | Partner: Michael | Gegner: Franz + Kurt | Mit: Fran
+ z\, Kurt\, Michael | Frei: Patrick
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 28 (Montag)
+DTSTART:20270405T190000
+DTEND:20270405T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2027-04-05-spiel-28-Erich@local
+DESCRIPTION:Spiel 28 | Partner: Patrick | Gegner: Franz + Kurt | Mit: Patr
+ ick\, Franz\, Kurt | Frei: Michael
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+END:VCALENDAR

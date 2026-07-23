@@ -1,0 +1,236 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tennisrunde Ravelsbach//Spielplan//DE
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Tennis Doppel Kurt 2026/27
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 1 (Montag)
+DTSTART:20260921T190000
+DTEND:20260921T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2026-09-21-spiel-1-Kurt@local
+DESCRIPTION:Spiel 1 | Partner: Franz | Gegner: Michael + Erich | Mit: Fran
+ z\, Michael\, Erich | Frei: Patrick
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 2 (Montag)
+DTSTART:20260928T190000
+DTEND:20260928T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2026-09-28-spiel-2-Kurt@local
+DESCRIPTION:Spiel 2 | Partner: Michael | Gegner: Patrick + Franz | Mit: Pa
+ trick\, Franz\, Michael | Frei: Erich
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 3 (Montag)
+DTSTART:20261005T190000
+DTEND:20261005T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2026-10-05-spiel-3-Kurt@local
+DESCRIPTION:Spiel 3 | Partner: Franz | Gegner: Erich + Patrick | Mit: Eric
+ h\, Patrick\, Franz | Frei: Michael
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 5 (Montag)
+DTSTART:20261019T190000
+DTEND:20261019T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2026-10-19-spiel-5-Kurt@local
+DESCRIPTION:Spiel 5 | Partner: Michael | Gegner: Erich + Patrick | Mit: Mi
+ chael\, Erich\, Patrick | Frei: Franz
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 6 (Montag)
+DTSTART:20261026T190000
+DTEND:20261026T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2026-10-26-spiel-6-Kurt@local
+DESCRIPTION:Spiel 6 | Partner: Franz | Gegner: Michael + Erich | Mit: Fran
+ z\, Michael\, Erich | Frei: Patrick
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 7 (Montag)
+DTSTART:20261102T190000
+DTEND:20261102T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2026-11-02-spiel-7-Kurt@local
+DESCRIPTION:Spiel 7 | Partner: Michael | Gegner: Patrick + Franz | Mit: Pa
+ trick\, Franz\, Michael | Frei: Erich
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 8 (Montag)
+DTSTART:20261109T190000
+DTEND:20261109T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2026-11-09-spiel-8-Kurt@local
+DESCRIPTION:Spiel 8 | Partner: Franz | Gegner: Erich + Patrick | Mit: Eric
+ h\, Patrick\, Franz | Frei: Michael
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 10 (Montag)
+DTSTART:20261123T190000
+DTEND:20261123T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2026-11-23-spiel-10-Kurt@local
+DESCRIPTION:Spiel 10 | Partner: Michael | Gegner: Erich + Patrick | Mit: M
+ ichael\, Erich\, Patrick | Frei: Franz
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 11 (Montag)
+DTSTART:20261130T190000
+DTEND:20261130T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2026-11-30-spiel-11-Kurt@local
+DESCRIPTION:Spiel 11 | Partner: Franz | Gegner: Michael + Erich | Mit: Fra
+ nz\, Michael\, Erich | Frei: Patrick
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 12 (Montag)
+DTSTART:20261207T190000
+DTEND:20261207T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2026-12-07-spiel-12-Kurt@local
+DESCRIPTION:Spiel 12 | Partner: Michael | Gegner: Patrick + Franz | Mit: P
+ atrick\, Franz\, Michael | Frei: Erich
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 13 (Montag)
+DTSTART:20261214T190000
+DTEND:20261214T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2026-12-14-spiel-13-Kurt@local
+DESCRIPTION:Spiel 13 | Partner: Franz | Gegner: Erich + Patrick | Mit: Eri
+ ch\, Patrick\, Franz | Frei: Michael
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 15 (Montag)
+DTSTART:20270104T190000
+DTEND:20270104T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2027-01-04-spiel-15-Kurt@local
+DESCRIPTION:Spiel 15 | Partner: Michael | Gegner: Erich + Patrick | Mit: M
+ ichael\, Erich\, Patrick | Frei: Franz
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 16 (Montag)
+DTSTART:20270111T190000
+DTEND:20270111T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2027-01-11-spiel-16-Kurt@local
+DESCRIPTION:Spiel 16 | Partner: Franz | Gegner: Michael + Erich | Mit: Fra
+ nz\, Michael\, Erich | Frei: Patrick
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 17 (Montag)
+DTSTART:20270118T190000
+DTEND:20270118T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2027-01-18-spiel-17-Kurt@local
+DESCRIPTION:Spiel 17 | Partner: Michael | Gegner: Patrick + Franz | Mit: P
+ atrick\, Franz\, Michael | Frei: Erich
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 18 (Montag)
+DTSTART:20270125T190000
+DTEND:20270125T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2027-01-25-spiel-18-Kurt@local
+DESCRIPTION:Spiel 18 | Partner: Franz | Gegner: Erich + Patrick | Mit: Eri
+ ch\, Patrick\, Franz | Frei: Michael
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 20 (Montag)
+DTSTART:20270208T190000
+DTEND:20270208T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2027-02-08-spiel-20-Kurt@local
+DESCRIPTION:Spiel 20 | Partner: Michael | Gegner: Erich + Patrick | Mit: M
+ ichael\, Erich\, Patrick | Frei: Franz
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 21 (Montag)
+DTSTART:20270215T190000
+DTEND:20270215T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2027-02-15-spiel-21-Kurt@local
+DESCRIPTION:Spiel 21 | Partner: Franz | Gegner: Michael + Erich | Mit: Fra
+ nz\, Michael\, Erich | Frei: Patrick
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 22 (Montag)
+DTSTART:20270222T190000
+DTEND:20270222T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2027-02-22-spiel-22-Kurt@local
+DESCRIPTION:Spiel 22 | Partner: Michael | Gegner: Patrick + Franz | Mit: P
+ atrick\, Franz\, Michael | Frei: Erich
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 23 (Montag)
+DTSTART:20270301T190000
+DTEND:20270301T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2027-03-01-spiel-23-Kurt@local
+DESCRIPTION:Spiel 23 | Partner: Franz | Gegner: Erich + Patrick | Mit: Eri
+ ch\, Patrick\, Franz | Frei: Michael
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 25 (Montag)
+DTSTART:20270315T190000
+DTEND:20270315T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2027-03-15-spiel-25-Kurt@local
+DESCRIPTION:Spiel 25 | Partner: Michael | Gegner: Erich + Patrick | Mit: M
+ ichael\, Erich\, Patrick | Frei: Franz
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 26 (Montag)
+DTSTART:20270322T190000
+DTEND:20270322T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2027-03-22-spiel-26-Kurt@local
+DESCRIPTION:Spiel 26 | Partner: Franz | Gegner: Michael + Erich | Mit: Fra
+ nz\, Michael\, Erich | Frei: Patrick
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 27 (Montag)
+DTSTART:20270329T190000
+DTEND:20270329T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2027-03-29-spiel-27-Kurt@local
+DESCRIPTION:Spiel 27 | Partner: Michael | Gegner: Patrick + Franz | Mit: P
+ atrick\, Franz\, Michael | Frei: Erich
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tennis Doppel - Spiel 28 (Montag)
+DTSTART:20270405T190000
+DTEND:20270405T210000
+DTSTAMP:20260723T123913Z
+UID:tennisrunde-ravelsbach-2027-04-05-spiel-28-Kurt@local
+DESCRIPTION:Spiel 28 | Partner: Franz | Gegner: Erich + Patrick | Mit: Eri
+ ch\, Patrick\, Franz | Frei: Michael
+LOCATION:Tennishalle Tie Break
+END:VEVENT
+END:VCALENDAR
